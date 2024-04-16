@@ -61,3 +61,8 @@ Constraints for an online bookstore can arise from various factors, including te
 1.Internet Connectivity: Users accessing the online bookstore are assumed to have a reliable internet connection to browse, search for, and purchase books online. Limited internet access or connectivity issues may impact the user experience and accessibility of the platform.
 
 2.Device Compatibility: The online bookstore is assumed to be compatible with various devices, including desktop computers, laptops, smartphones, and tablets. Users are expected to access the platform using modern web browsers and operating systems.
+
+
+# ues case 
+![image](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/ffda561b-0a6c-480b-aa23-14480f6aa5fb)
+
