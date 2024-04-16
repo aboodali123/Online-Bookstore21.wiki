@@ -9,8 +9,6 @@ Browse through our curated collections or search for your favorite authors and t
 # Actors/ Roles
 Customer/User
 
-Administrator/Staff
-
 Author/Publisher
 
 # Functional Requirements
@@ -66,3 +64,14 @@ Constraints for an online bookstore can arise from various factors, including te
 # ues case 
 ![image](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/ffda561b-0a6c-480b-aa23-14480f6aa5fb)
 
+# use case description
+
+| use case name | online book store |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors| Author |
+|Precondition| Customer must be logged into the online book story.
+|             | Author availability must be known.
+|postcondition| Customer must be choose the book.
+|             | Customer must be add the book in shopping basket.
+|
