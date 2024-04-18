@@ -70,8 +70,13 @@ Constraints for an online bookstore can arise from various factors, including te
 ---|---|
 |Primary Actors| Customer |
 |Secondary Actors| Author |
-|Precondition| Customer must be logged into the online book story.
+|Precondition| Customer must be logged into the online bookstore.
 |             | Author availability must be known.
-|postcondition| Customer must be choose the book.
-|             | Customer must be add the book in shopping basket.
-|
+|postcondition| Customer must choose the book.
+|             | Customer must add the book to the shopping basket.
+|Normali Flow | Customer chooses the preferred book.
+|             | Customer provides buying step.
+|             | Buying confirmation is received.
+|             | Customer selects desired data book.
+|             | Platform checks book availability for the selected date and time.
+|             | Customer provides payment details.
