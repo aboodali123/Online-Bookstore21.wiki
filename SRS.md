@@ -7,14 +7,17 @@ Welcome to our online bookstore! Whether you're an avid reader, a student, or so
 Browse through our curated collections or search for your favorite authors and titles. With convenient browsing options and secure payment methods, finding and purchasing your next literary adventure has never been easier.
 
 # Actors
-Customer : It is the target group and is responsible for purchasing, payment, and search operations.
+Customer: It is the target group and is responsible for purchasing, payment, and search operations.
 
-Author :  An author who has their books available on the online bookstore. 
+Author:  An author who has their books available on the online bookstore. 
 
 # context diagram
 
+![WhatsApp Image 2024-05-18 at 21 53 14_e689330b](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/8e4751c6-7371-44b0-8685-d32f1bfe7daa)
+
 # use case
  
+![WhatsApp Image 2024-05-18 at 19 32 13_c4fb7226](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/f23e8e2f-4704-4ddc-b081-006b4dbb3872)
 
 # use case description
 
