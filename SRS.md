@@ -6,10 +6,10 @@ Welcome to our online bookstore! Whether you're an avid reader, a student, or so
 
 Browse through our curated collections or search for your favorite authors and titles. With convenient browsing options and secure payment methods, finding and purchasing your next literary adventure has never been easier.
 
-# Actors/ Roles
-Customer/User
+# Actors
+Customer : It is the target group and is responsible for purchasing, payment, and search operations.
 
-Author/Publisher
+Author :  An author who has their books available on the online bookstore. 
 
 # Functional Requirements
  Functional requirements for an online bookstore typically include features and capabilities that enable users to browse, search for, purchase, and manage books. Here's a breakdown:
