@@ -14,6 +14,23 @@ Author :  An author who has their books available on the online bookstore.
 # use case
  
 
+# use case description
+
+| use case name | online book store |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors| Author |
+|Precondition| Customer must be logged into the online bookstore.
+|             | Author availability must be known.
+|postcondition| Customer must choose the book.
+|             | Customer must add the book to the shopping basket.
+|Normali Flow | Customer chooses the preferred book.
+|             | Customer provides buying step.
+|             | Buying confirmation is received.
+|             | Customer selects desired data book.
+|             | Platform checks book availability for the selected date and time.
+|             | Customer provides payment details.
+
 # Functional Requirements
  Functional requirements for an online bookstore typically include features and capabilities that enable users to browse, search for, purchase, and manage books. Here's a breakdown:
 
@@ -71,22 +88,6 @@ Constraints for an online bookstore can arise from various factors, including te
 2.Device Compatibility: The online bookstore is assumed to be compatible with various devices, including desktop computers, laptops, smartphones, and tablets. Users are expected to access the platform using modern web browsers and operating systems.
 
 
-# Use case 
-![image](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/ffda561b-0a6c-480b-aa23-14480f6aa5fb)
 
-# use case description
 
-| use case name | online book store |
----|---|
-|Primary Actors| Customer |
-|Secondary Actors| Author |
-|Precondition| Customer must be logged into the online bookstore.
-|             | Author availability must be known.
-|postcondition| Customer must choose the book.
-|             | Customer must add the book to the shopping basket.
-|Normali Flow | Customer chooses the preferred book.
-|             | Customer provides buying step.
-|             | Buying confirmation is received.
-|             | Customer selects desired data book.
-|             | Platform checks book availability for the selected date and time.
-|             | Customer provides payment details.
+
