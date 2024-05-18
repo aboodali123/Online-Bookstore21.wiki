@@ -34,10 +34,17 @@ Scope
 # System Architecture
 
 
-Overview 
+## Overview 
 
 1.1 Introduction: The system architecture of our website is designed to provide a robust and scalable platform, facilitate user interactions, and ensure smooth navigation through the site to choose your favorite books.
 
+![Screenshot 2024-05-18 152458](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/cd0c5c19-ab11-4f70-ac33-41b4cb86d1d8)
+
+## Components
+
+Interactions
+
+![Screenshot 2024-05-18 162233](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/df1cfa45-ccb0-49a9-9b2c-43aa761f4681)
 
 # Design patterns and principles
 
@@ -66,8 +73,62 @@ The Factory Method Pattern can be used to create instances of different types of
 ![image](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/25d2e7dd-8341-43c5-96ce-e4bba8c88945)
 
 
-Database Schema
-
-Data Flow Diagrams
+## Database Schema
 
 
+# User Interface Design
+
+## Wireframes 
+
+
+## Navigations 
+
+1. Homepage: Showcases featured books, bestsellers, and current promotions.
+Quick links to popular categories and new arrivals.
+
+2. Header Navigation: The search Bar is Prominently placed to allow users to search for books by title, author, ISBN, or keywords.
+
+3. Sidebar Navigation: Categories List of book categories and subcategories for easy browsing (e.g., Fiction, Non-Fiction, Children’s Books, Textbooks).
+
+4. Footer Navigation: Customer Service Links to help pages, FAQs, contact information, and return policies.
+
+5. Search Functionality: Auto-Suggestions As users type in the search bar, provide suggestions for book titles, authors, and categories.
+
+6. Navigation Aids: Recently Viewed Section displays books that the user recently viewed for easy access.
+
+
+## UI Components 
+
+1. Header: Logo Positioned at the top left, serving as a link to the homepage.
+Search Bar Centrally located or at the top right, with a placeholder text like "Search books by title, author, or ISBN".
+
+2. Homepage: Featured Sections Rows or grids highlighting Bestsellers, New Arrivals, and Recommended for You (personalized recommendations)
+
+3. Category Pages: Category Header Displays the category name with an optional description or banner image.
+
+4. Product Page: Book Image High-resolution image of the book cover.
+Book Details Title, author, price, format, availability, and short description
+
+5. Cart and Checkout:  Cart Summary List of items in the cart with thumbnails, titles, quantities, prices, and a total amount.
+Update Options Buttons to change quantities or remove items from the cart.
+
+
+# Dependencies
+
+## External Libraries
+
+1.1 Payment Gateway Integration: Services like Stripe, PayPal, or Braintree for secure and reliable payment processing. 
+
+1.2 Search and Discovery: Libraries like Elasticsearch or for fast and efficient search functionality with features like autocomplete and typo-tolerance.
+
+1.3 Analytics and Tracking: Integration with tools like Google Analytics to track user behavior, monitor website traffic, and gather insights for optimization.
+
+## Services
+
+1. Catalog Management Service: Book Listing Service to retrieve a list of books based on various criteria like category, author, or search keywords.
+
+2. Order Management Service: Order Creation Process for creating a new order when a customer makes a purchase.
+
+3. Payment Processing Service: Payment Gateway Integration Interface with third-party payment gateways to process transactions securely.
+
+6. Search Service: Search Indexing Index books and categories to support fast and relevant search queries.
