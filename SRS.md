@@ -11,6 +11,9 @@ Customer : It is the target group and is responsible for purchasing, payment, an
 
 Author :  An author who has their books available on the online bookstore. 
 
+# use case
+ 
+
 # Functional Requirements
  Functional requirements for an online bookstore typically include features and capabilities that enable users to browse, search for, purchase, and manage books. Here's a breakdown:
 
