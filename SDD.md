@@ -74,10 +74,23 @@ The Factory Method Pattern can be used to create instances of different types of
 
 ## Database Schema
 
+********************************************
 
 # User Interface Design
 
 ## Wireframes 
+
+![Screenshot 2024-05-18 230429](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/9fabaade-c235-40a8-ae26-8cdb3de3cafd)
+
+![Screenshot 2024-05-18 230939](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/827b1788-1d85-41f0-bbb6-c187e334627e)
+
+![Screenshot 2024-05-18 231401](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/ed8b7b52-856a-4b00-8f66-6bb1b88944fb)
+
+![Screenshot 2024-05-18 232109](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/0b46a18c-e5ce-477d-b721-d36aec74993d)
+
+![Screenshot 2024-05-18 234533](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/4640dae4-0a54-4f00-a898-6a4767d3347b)
+
+![Screenshot 2024-05-18 233449](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/e6930905-a8b3-4ce2-8dfc-caf109a5f95b)
 
 
 ## Navigations 
