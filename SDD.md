@@ -70,8 +70,7 @@ The Factory Method Pattern can be used to create instances of different types of
 
 ## Entity Relationship Diagram
 
-![image](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/25d2e7dd-8341-43c5-96ce-e4bba8c88945)
-
+![Screenshot 2024-05-18 180117](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/ae626e8a-2cf5-42a4-b99f-401c07909af8)
 
 ## Database Schema
 
