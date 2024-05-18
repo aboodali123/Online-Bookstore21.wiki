@@ -33,6 +33,35 @@ Author :  An author who has their books available on the online bookstore.
 |             | Platform checks book availability for the selected date and time.
 |             | Customer provides payment details.
 
+
+
+| use case name | User name and password |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors|  login |
+|Precondition| The password must meet certain criteria to ensure security This often includes requirements such as a minimum length a mix of uppercase and lowercase letters numbers and special characters These criteria help strengthen the password against potential attacks
+|postcondition| The user is able to reset their password to a new one securely The old password is invalidated and the new password is updated in the database The user can log in using the new password.
+|Description| A username is a unique identifier chosen by the user during the registration process It serves as the user's identity when logging into the online bookstore's system Usernames are often used in conjunction with passwords to authenticate users and grant them access to their accounts Usernames can be alphanumeric and may contain special characters, depending on the system's requirements Usernames are typically publicly visible within the bookstore's system, allowing users to interact with each other, such as leaving reviews or participating in discussions
+
+| use case name | Choose book |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors| None |
+|Precondition| The bookstore's database must contain a selection of books available for browsing and purchase The system should display accurate and up-to-date information about each book including title author description
+|postcondition| If the user chooses to add a book to their cart The selected book is successfully added to the user's shopping cart The total price of the user's cart is updated to reflect the addition of the selected book The user is provided with options to continue shopping or proceed to checkout.
+|Description| Upon accessing the online bookstore's website or application, users are presented with a user-friendly interface designed to facilitate book discovery Users can navigate through various sections such as "Featured Books" "Best Sellers" "Genres" or "Search" to explore the bookstore's collection.
+
+| use case name | shopping basket |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors| None |
+|Precondition| The user must be authenticated, either by logging into their existing account or proceeding as a guest (with limited functionalities) If the user is a guest, they may be prompted to create an account during the checkout process to proceed with their purchase.
+|postcondition| After the user adds an item to the shopping basket The selected book is successfully added to the user's shopping basket The total quantity and cost of items in the shopping basket are updated accordingly The user may proceed to checkout or continue shopping with the updated shopping basket.
+|Description|
+
+
+
+
 # Functional Requirements
  Functional requirements for an online bookstore typically include features and capabilities that enable users to browse, search for, purchase, and manage books. Here's a breakdown:
 
