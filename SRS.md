@@ -21,22 +21,6 @@ Author:  An author who has their books available on the online bookstore.
 
 # use case description
 
-| use case name | online book store |
----|---|
-|Primary Actors| Customer |
-|Secondary Actors| Author |
-|Precondition| Customer must be logged into the online bookstore.
-|             | Author availability must be known.
-|postcondition| Customer must choose the book.
-|             | Customer must add the book to the shopping basket.
-|Normali Flow | Customer chooses the preferred book.
-|             | Customer provides buying step.
-|             | Buying confirmation is received.
-|             | Customer selects desired data book.
-|             | Platform checks book availability for the selected date and time.
-|             | Customer provides payment details.
-
-
 
 | use case name | User name and password |
 ---|---|
@@ -60,7 +44,25 @@ Author:  An author who has their books available on the online bookstore.
 |Secondary Actors| None |
 |Precondition| The user must be authenticated, either by logging into their existing account or proceeding as a guest (with limited functionalities) If the user is a guest, they may be prompted to create an account during the checkout process to proceed with their purchase.
 |postcondition| After the user adds an item to the shopping basket The selected book is successfully added to the user's shopping basket The total quantity and cost of items in the shopping basket are updated accordingly The user may proceed to checkout or continue shopping with the updated shopping basket.
-|Description|
+|Description| Upon adding the first item to the shopping basket, a visible icon or button representing the shopping basket appears in the user interface typically located in the header or navigation bar Clicking on the shopping basket icon or button opens a dropdown or modal window displaying the contents of the user's shopping basket.
+
+| use case name | buying |
+---|---|
+|Primary Actors| Customer |
+|Secondary Actors| bank |
+|Precondition| The user must have selected one or more items to purchase and added them to their shopping basket The shopping basket should display the selected items their quantities and the total cost allowing the user to review their choices before proceeding.
+|postcondition| After the user completes the purchase an order confirmation page or message is displayed confirming that the transaction was successful The confirmation includes details such as the order number purchased items total cost and estimated delivery date
+|Description| After adding desired books to the shopping basket the user proceeds to checkout by clicking on the "Checkout" button or a similar option.
+
+| use case name | Add books |
+---|---|
+|Primary Actors| Author |
+|Secondary Actors| edit books |
+|Precondition| The online bookstore's database must include the books authored by the specific author Books authored by the author should be properly categorized and listed within the system.
+|postcondition| After the user selects and adds books authored by the specific author to their shopping basket The selected books are successfully added to the user's shopping basket The shopping basket reflects the addition of the author's books including their titles quantities and prices.
+|Description| The system displays a list of books authored by the selected author Each book listing includes essential information such as title cover image author name description price and format options.
+
+
 
 
 
