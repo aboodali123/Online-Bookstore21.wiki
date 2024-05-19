@@ -1,22 +1,22 @@
 # Table of Contents
 
-. Introduction
+1. [System Architecture](#System-Architecture)
+
+1. [Design Patterns and Principles](#Design-Patterns-and-Principles)
+
+1. [Data Design](#Data-Design)
+
+1. [User Interface Design](#User-Interface-Design)
+
+1. [Dependencies](#Dependencies)
+
+
+# Introduction
 
 Design, where every click opens the door to limitless literary discovery and digital fun. Located at the intersection of technology and storytelling, our virtual library is a haven for book lovers and technology enthusiasts alike.
 
-In our digital aisles you'll find a meticulously curated collection of eBooks, audiobooks, and digital publications spanning genres and interests. Of the puzzles 
+In our digital aisles, you'll find a meticulously curated collection of eBooks, audiobooks, and digital publications spanning genres and interests. Of the puzzles 
 
-. System Architecture
-
-. Design Patterns and Principles
-
-. Data Design
-
-. User Interface Design
-
-. Dependencies
-
-# Introduction
 ## Purpose 
 
 1. **The introduction sets the tone for the bookstore, welcoming visitors and orienting them to the platform's offerings. It may convey the bookstore's mission, values, and commitment to providing quality literature.
