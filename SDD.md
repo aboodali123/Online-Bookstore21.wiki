@@ -1,5 +1,10 @@
 # Table of Contents
+
 . Introduction
+
+Detalis Design, where every click opens the door to limitless literary discovery and digital fun. Located at the intersection of technology and storytelling, our virtual library is a haven for book lovers and technology enthusiasts alike.
+
+In our digital aisles you'll find a meticulously curated collection of eBooks, audiobooks, and digital publications spanning genres and interests. Of the puzzles 
 
 . System Architecture
 
