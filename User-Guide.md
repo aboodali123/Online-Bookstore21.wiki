@@ -1,3 +1,15 @@
+# Tabel of content
+1. [Introductio](#Introductio)
+1. [System Requirements](#System-Requirements)
+1. [Before you Begin](#Before-you-Begin])
+1. [Installation Procedure](#Installation-Procedure)
+1. [configuration Settings](#configuration-Settings)
+1. [Troubleshooting](#Troubleshooting)
+1. [Testing and Verification](#Testing-and-Verification#)
+1. [Maintenance and Upgrades](#Maintenance-and-Upgrades)
+1. [Technical Support and Contact Information](#Technical-Support-and-Contact-Information)
+1. [Appendix](#Appendix)
+
 # Introduction
 
 Welcome to [Book Store Name], your ultimate destination for all things books! This user guide is designed to walk you through the ins and outs of our online platform, ensuring your browsing, purchasing, and overall experience with us is seamless and enjoyable.
@@ -27,6 +39,75 @@ Filtering and sorting options.
 3. Gift Shoppers: People looking to buy books as gifts for friends, family, or colleagues.
 
 4. Internet Access: Users must have a stable internet connection to access the online book store.
+
+# User interface overview
+
+
+## Login page
+
+
+![Screenshot 2024-05-19 15310744](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/8c6d4a2f-5566-47a5-82ac-13d60437989f)
+
+
+## Product display page and book selection
+
+
+![Screenshot 2024-05-19 15482233](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/bd4b5ffb-6e90-4fe0-8e1e-4a9de4b59f45)
+
+
+## Product display page and book selection
+
+
+![Screenshot 2024-05-19 15291544](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/9fad30f2-d9ec-42f1-b84e-843ea0786623)
+
+
+## Selected products basket page
+
+
+![Screenshot 2024-05-19 15485333333](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/dde16a01-4e9a-4525-a622-d5364a6ec564)
+
+
+## Payment method page and choose the appropriate method
+
+
+![Screenshot 2024-05-19 1557587777](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/a782e7f5-1c52-4436-9ceb-bf9a88fda269)
+
+
+
+
+## How to log in?
+
+
+![Screenshot 2024-05-19 232237](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/472fbfcb-9ab6-46c7-b28e-376053909ea7)
+
+
+## Click on the login button
+
+
+![Screenshot 2024-05-19 231217](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/6a4acf11-82dd-4c9c-9d49-4322efab826e)
+
+
+First, register your email and password, then press submit
+
+
+## How to sign up?
+
+
+![Screenshot 2024-05-19 232517](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/80962f76-7c88-4a6e-b3db-fde5c8a96c7b)
+
+
+First, you must enter an email, password, first name, and last name, then press submit
+
+
+## Did you forget the password?
+
+
+![Screenshot 2024-05-19 233000](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/f1cab0d2-0a76-4500-87c5-5cd8d29d43ce)
+
+
+If you forgot your password, you must enter your email or phone number and we will send you a confirmation code
+
+
 
 # System Requirements
 
