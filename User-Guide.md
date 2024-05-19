@@ -18,7 +18,7 @@ Welcome to [Book Store Name], your ultimate destination for all things books! Th
 ## Description of the main interface elements
 
 
-
+![Screenshot 2024-05-20 013011](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/1b671067-5636-4149-8147-81ca3c3947dc)
 
 
 This is the home page so you can log in and purchase various books from around the world
@@ -27,7 +27,22 @@ This is the home page so you can log in and purchase various books from around t
 ## Explanation of menus, buttons, icons, and other interactive components
 
 
+![Screenshot 2024-05-20 013033](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/f14b3ffb-fa91-4c7c-b1a3-485cbf12b04d)
 
+
+Book display page to see books from all over the world and distinctive books
+
+
+![Screenshot 2024-05-20 013022](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/282941a2-11c0-404f-badb-a75f9ce722a5)
+
+
+Go to the cart page to see what you have added to it and choose the number of books you want
+
+
+![Screenshot 2024-05-20 013043](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/58a90083-28cd-4dbb-b077-b906026464fe)
+
+
+Payment page: Choose the method you want to pay with
 
 
 # Features and Functionality
