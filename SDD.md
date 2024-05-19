@@ -12,7 +12,7 @@
 . Dependencies
 
 # Introduction
-## Purpose Online Bookstore
+## Purpose 
 
 1. **The introduction sets the tone for the bookstore, welcoming visitors and orienting them to the platform's offerings. It may convey the bookstore's mission, values, and commitment to providing quality literature.
 
