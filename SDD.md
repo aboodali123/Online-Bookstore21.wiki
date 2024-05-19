@@ -2,7 +2,7 @@
 
 . Introduction
 
-Detalis Design, where every click opens the door to limitless literary discovery and digital fun. Located at the intersection of technology and storytelling, our virtual library is a haven for book lovers and technology enthusiasts alike.
+Design, where every click opens the door to limitless literary discovery and digital fun. Located at the intersection of technology and storytelling, our virtual library is a haven for book lovers and technology enthusiasts alike.
 
 In our digital aisles you'll find a meticulously curated collection of eBooks, audiobooks, and digital publications spanning genres and interests. Of the puzzles 
 
@@ -93,9 +93,23 @@ The Factory Method Pattern can be used to create instances of different types of
 
 ![Screenshot 2024-05-18 232109](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/0b46a18c-e5ce-477d-b721-d36aec74993d)
 
-![Screenshot 2024-05-18 234533](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/4640dae4-0a54-4f00-a898-6a4767d3347b)
-
 ![Screenshot 2024-05-18 233449](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/e6930905-a8b3-4ce2-8dfc-caf109a5f95b)
+
+# prototype
+
+![Screenshot 2024-05-19 15310744](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/8c6d4a2f-5566-47a5-82ac-13d60437989f)
+
+
+![Screenshot 2024-05-19 15482233](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/bd4b5ffb-6e90-4fe0-8e1e-4a9de4b59f45)
+
+
+![Screenshot 2024-05-19 15291544](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/9fad30f2-d9ec-42f1-b84e-843ea0786623)
+
+
+![Screenshot 2024-05-19 15485333333](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/dde16a01-4e9a-4525-a622-d5364a6ec564)
+
+
+![Screenshot 2024-05-19 1557587777](https://github.com/aboodali123/Online-Bookstore21/assets/163131975/a782e7f5-1c52-4436-9ceb-bf9a88fda269)
 
 
 ## Navigations 
